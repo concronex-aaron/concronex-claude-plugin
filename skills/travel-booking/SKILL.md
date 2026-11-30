@@ -1,6 +1,6 @@
 ---
 name: travel-booking
-description: Search hotels and flights through Concronex, prepare an exact re-verified offer, hand the user a Concronex checkout link to approve and pay, and check or cancel their hotel and flight bookings. Use when the user wants a hotel stay or a flight, or asks about a travel booking made through their current Concronex connection. Not for equipment rental.
+description: Book hotels and flights through Concronex, from search to a confirmed reservation: search live rates, prepare an exact re-verified offer, hand the user a Concronex checkout link to approve and pay, confirm the result, and check or cancel their bookings. Use when the user wants to find or book a hotel stay or a flight, or asks about a travel booking made through their current Concronex connection. Not for equipment rental.
 ---
 
 # Hotels and flights with Concronex

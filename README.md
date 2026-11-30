@@ -1,6 +1,6 @@
 # Concronex for Claude
 
-Find rental equipment from participating suppliers, check exact-date availability and preliminary pricing, and manage eligible reservations through Claude.
+Book hotels and flights from Claude, from search to a confirmed reservation, then check or cancel them in the same conversation. Also find rental equipment from participating suppliers, check exact-date availability and preliminary pricing, and manage eligible reservations.
 
 The plugin includes the `rental-booking` and `travel-booking` skills and the Concronex remote connector at `https://claude.concronex.com/mcp`. Supplier coverage and bookable options depend on the current catalogue, availability and supplier terms. Hotels and flights work only where your Concronex connection offers the travel tools; where it does not, Claude says so and rental works as before.
 
@@ -28,7 +28,7 @@ Hotel and flight inventory is supplied by Nuitée Connect. Try asking:
 - Prepare that fare so I can review the final price and pay.
 - Show my hotel and flight bookings, or the cancellation terms for one of them.
 
-Claude can search and prepare an offer, but it cannot book or pay. Preparing re-verifies the price and conditions and books nothing. You enter traveller details, approve the exact price and pay on a Concronex checkout page through Nuitée's payment form; Nuitée is the merchant of record. Do not share card or passport details in chat. A prepared offer, a confirmed reservation and an issued airline ticket are separate states, and Claude reports which one your booking is in. Hotels and flights are always separate bookings, never a package. Cancelling needs a separate confirmation in chat after the exact cancellation terms are shown. Test (sandbox) results are labelled as test inventory and are not real offers.
+Claude takes a hotel or flight from search to a confirmed booking. It searches live rates and has the exact price and conditions re-verified, which books nothing. You then enter traveller details, approve the exact price and pay on one Concronex checkout page through Nuitée's payment form. Nuitée is the merchant of record, and Claude itself never books or pays. Once you have paid, Claude reports the booking's real status and reference in the conversation. Do not share card or passport details in chat. A prepared offer, a confirmed reservation and an issued airline ticket are separate states, and Claude reports which one your booking is in. Hotels and flights are always separate bookings, never a package. Cancelling needs a separate confirmation in chat after the exact cancellation terms are shown. Test (sandbox) results are labelled as test inventory and are not real offers.
 
 ## Your connection and information
 
