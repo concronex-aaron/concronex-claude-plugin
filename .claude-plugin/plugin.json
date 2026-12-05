@@ -1,7 +1,7 @@
 {
   "name": "concronex",
   "displayName": "Concronex",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Book hotels and flights from Claude, from search to a confirmed reservation: live rates, the exact price checked with the supplier, one secure checkout page to approve and pay, then status and cancellation in the conversation. Also finds rental equipment and manages eligible reservations.",
   "author": { "name": "Concronex", "url": "https://concronex.com" },
   "homepage": "https://concronex.com",
